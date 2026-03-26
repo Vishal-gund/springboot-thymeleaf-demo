@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html
+	xmlns="http://www.thymeleaf.org"
+>
+	<head>
+		<title>Registered Page</title>
+		<meta charset="UTF-8">
+		<style>
+			.btn{
+			    display: inline-block;
+			    padding: 10px 20px;
+			    background-color: #4CAF50;
+			    color: white;
+			    text-decoration: none;
+			    border-radius: 5px;
+			    font-size: 16px;
+			}
+
+			.btn:hover{
+			    background-color: #45a049;
+			}
+		</style>
+	</head>
+	
+	<body>
+		<div th:object ="${user}">
+			
+			<h1>User Information</h1>
+			
+			<p>Id : <strong th:text ="*{id}"></strong></p>
+			<p>Name : <strong th:text ="*{name}"></strong></p>
+			<p>Email : <strong th:text ="*{email}"> </strong></p>
+			<p>Password : <strong th:text ="*{password}"> </strong></p>
+			<p>Phone No : <strong th:text ="*{phoneNo}"> </strong></p>
+			
+			<a class = "btn" th:href  ="@{/register}">SignUp</a>
+		</div>
+	</body>
+</html>
